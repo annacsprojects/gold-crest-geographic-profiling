@@ -11,7 +11,7 @@ This is a Python web application built for my Gold CREST Award project. It gathe
 
 # The Project's Structure
 'data/' - Contains the crime_scenes.csv file.
-'src/dashboard/app.py' - This includes the code that builds the map and UI on the web app.
+'src/app.py' - This includes the code that builds the map and UI on the web app.
 'requirements.txt' - Lists the external Python libraries needed to run the map.
 '.venv/' - An environemtn used to keep the project libraries isolated.
 

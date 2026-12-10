@@ -109,7 +109,7 @@ def run_circle_theory_test(coords):
         dlat = (pt[0] - center[0]) * 111000
         dlon = (pt[1]) - center[1] * 111000 * lon_scale
         dist_from_center = np.sqrt(dlat**2 + dlon**2)
-        if dist_from_center > (radius_meters * 1.02):
+        if dist_from_center > (radius_meters * 1.05):
                 return False, center, radius_meters #If all points fall outside the radius, offender is likely a Commuter.
 
     return True, center, radius_meters # All points are within circle radius, likely to be a Marauder offender
