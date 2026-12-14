@@ -95,9 +95,6 @@ HeatMap(
     }
         ).add_to(interactive_map)
 
-# Adding a heatmap
-HeatMap(coords_array.tolist()).add_to(interactive_map)
-
 # Plotting the three bases with distinct colouring
 models=[
      {"name": "Centroid (Mean)", "coords": mean_base, "color": "red", "icon": "home"},
@@ -122,7 +119,6 @@ for index, row in case_filtered_df.iterrows():
 radius=9500
 folium.Circle(
      location=[circle_center[0], circle_center[1]],
-     radius=circle_radius,
      colour="black",
      weight=1,
      fill_opacity=0.2,
